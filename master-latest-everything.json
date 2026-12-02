@@ -861,6 +861,13 @@
           "proto": "WATER_GUN_FAST",
           "type": 11,
           "power": 5
+        },
+        "283": {
+          "moveId": 283,
+          "moveName": "Waterfall",
+          "proto": "WATERFALL_FAST",
+          "type": 11,
+          "power": 13
         }
       },
       "chargedMoves": {
@@ -5139,6 +5146,13 @@
           "proto": "METEOR_MASH",
           "type": 9,
           "power": 100
+        },
+        "382": {
+          "moveId": 382,
+          "moveName": "Mystical Fire",
+          "proto": "MYSTICAL_FIRE",
+          "type": 10,
+          "power": 60
         }
       },
       "genId": 1,
@@ -10067,6 +10081,13 @@
               "type": 6,
               "power": 105
             },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
             "79": {
               "moveId": 79,
               "moveName": "Thunderbolt",
@@ -10080,6 +10101,13 @@
               "proto": "ROCK_BLAST",
               "type": 6,
               "power": 50
+            },
+            "304": {
+              "moveId": 304,
+              "moveName": "Earth Power",
+              "proto": "EARTH_POWER",
+              "type": 5,
+              "power": 100
             }
           },
           "types": {
@@ -10244,6 +10272,20 @@
               "proto": "STONE_EDGE",
               "type": 6,
               "power": 105
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "123": {
+              "moveId": 123,
+              "moveName": "Brick Break",
+              "proto": "BRICK_BREAK",
+              "type": 2,
+              "power": 40
             },
             "251": {
               "moveId": 251,
@@ -15907,6 +15949,13 @@
           "proto": "SURF",
           "type": 11,
           "power": 60
+        },
+        "391": {
+          "moveId": 391,
+          "moveName": "Triple Axel",
+          "proto": "TRIPLE_AXEL",
+          "type": 15,
+          "power": 60
         }
       },
       "genId": 1,
@@ -16384,9 +16433,23 @@
           "proto": "LOW_KICK_FAST",
           "type": 2,
           "power": 5
+        },
+        "208": {
+          "moveId": 208,
+          "moveName": "Karate Chop",
+          "proto": "KARATE_CHOP_FAST",
+          "type": 2,
+          "power": 10
         }
       },
       "chargedMoves": {
+        "28": {
+          "moveId": 28,
+          "moveName": "Cross Chop",
+          "proto": "CROSS_CHOP",
+          "type": 2,
+          "power": 50
+        },
         "77": {
           "moveId": 77,
           "moveName": "Thunder Punch",
@@ -16407,6 +16470,13 @@
           "proto": "THUNDERBOLT",
           "type": 13,
           "power": 80
+        },
+        "251": {
+          "moveId": 251,
+          "moveName": "Wild Charge",
+          "proto": "WILD_CHARGE",
+          "type": 13,
+          "power": 90
         }
       },
       "genId": 1,
@@ -18138,6 +18208,13 @@
           "proto": "ANCIENT_POWER",
           "type": 6,
           "power": 70
+        },
+        "106": {
+          "moveId": 106,
+          "moveName": "Scald",
+          "proto": "SCALD",
+          "type": 11,
+          "power": 75
         },
         "107": {
           "moveId": 107,
@@ -23157,6 +23234,13 @@
         }
       },
       "quickMoves": {
+        "205": {
+          "moveId": 205,
+          "moveName": "Thunder Shock",
+          "proto": "THUNDER_SHOCK_FAST",
+          "type": 13,
+          "power": 4
+        },
         "221": {
           "moveId": 221,
           "moveName": "Tackle",
@@ -23707,6 +23791,13 @@
         }
       },
       "quickMoves": {
+        "207": {
+          "moveId": 207,
+          "moveName": "Low Kick",
+          "proto": "LOW_KICK_FAST",
+          "type": 2,
+          "power": 5
+        },
         "227": {
           "moveId": 227,
           "moveName": "Rock Throw",
@@ -37717,6 +37808,13 @@
           "proto": "UPPER_HAND",
           "type": 2,
           "power": 50
+        },
+        "488": {
+          "moveId": 488,
+          "moveName": "Chilling Water",
+          "proto": "CHILLING_WATER",
+          "type": 11,
+          "power": 65
         }
       },
       "genId": 3,
@@ -43330,6 +43428,13 @@
         }
       },
       "chargedMoves": {
+        "64": {
+          "moveId": 64,
+          "moveName": "Rock Slide",
+          "proto": "ROCK_SLIDE",
+          "type": 6,
+          "power": 75
+        },
         "89": {
           "moveId": 89,
           "moveName": "Cross Poison",
@@ -46529,6 +46634,13 @@
           "proto": "ZAP_CANNON",
           "type": 13,
           "power": 140
+        },
+        "372": {
+          "moveId": 372,
+          "moveName": "Meteor Beam",
+          "proto": "METEOR_BEAM",
+          "type": 6,
+          "power": 140
         }
       },
       "genId": 3,
@@ -46605,6 +46717,13 @@
           "proto": "EARTHQUAKE",
           "type": 5,
           "power": 140
+        },
+        "39": {
+          "moveId": 39,
+          "moveName": "Ice Beam",
+          "proto": "ICE_BEAM",
+          "type": 15,
+          "power": 95
         },
         "40": {
           "moveId": 40,
@@ -48873,6 +48992,13 @@
           "proto": "BRAVE_BIRD",
           "type": 3,
           "power": 130
+        },
+        "317": {
+          "moveId": 317,
+          "moveName": "Blaze Kick",
+          "proto": "BLAZE_KICK",
+          "type": 10,
+          "power": 40
         },
         "341": {
           "moveId": 341,
@@ -55616,6 +55742,13 @@
           "proto": "WEATHER_BALL_ICE",
           "type": 15,
           "power": 55
+        },
+        "488": {
+          "moveId": 488,
+          "moveName": "Chilling Water",
+          "proto": "CHILLING_WATER",
+          "type": 11,
+          "power": 65
         }
       },
       "genId": 4,
@@ -67053,6 +67186,13 @@
         }
       },
       "quickMoves": {
+        "207": {
+          "moveId": 207,
+          "moveName": "Low Kick",
+          "proto": "LOW_KICK_FAST",
+          "type": 2,
+          "power": 5
+        },
         "227": {
           "moveId": 227,
           "moveName": "Rock Throw",
@@ -67075,6 +67215,13 @@
           "proto": "ANCIENT_POWER",
           "type": 6,
           "power": 70
+        },
+        "64": {
+          "moveId": 64,
+          "moveName": "Rock Slide",
+          "proto": "ROCK_SLIDE",
+          "type": 6,
+          "power": 75
         },
         "131": {
           "moveId": 131,
@@ -71040,6 +71187,13 @@
           "proto": "ACID_FAST",
           "type": 4,
           "power": 11
+        },
+        "250": {
+          "moveId": 250,
+          "moveName": "Volt Switch",
+          "proto": "VOLT_SWITCH_FAST",
+          "type": 13,
+          "power": 13
         }
       },
       "chargedMoves": {
@@ -71049,6 +71203,13 @@
           "proto": "DISCHARGE",
           "type": 13,
           "power": 65
+        },
+        "58": {
+          "moveId": 58,
+          "moveName": "Aqua Tail",
+          "proto": "AQUA_TAIL",
+          "type": 11,
+          "power": 50
         },
         "79": {
           "moveId": 79,
@@ -71063,6 +71224,13 @@
           "proto": "CRUNCH",
           "type": 17,
           "power": 65
+        },
+        "306": {
+          "moveId": 306,
+          "moveName": "Lunge",
+          "proto": "LUNGE",
+          "type": 7,
+          "power": 55
         }
       },
       "genId": 5,
@@ -71174,6 +71342,20 @@
           "proto": "ACID_SPRAY",
           "type": 4,
           "power": 20
+        },
+        "306": {
+          "moveId": 306,
+          "moveName": "Lunge",
+          "proto": "LUNGE",
+          "type": 7,
+          "power": 55
+        },
+        "353": {
+          "moveId": 353,
+          "moveName": "Psychic Fangs",
+          "proto": "PSYCHIC_FANGS",
+          "type": 14,
+          "power": 25
         },
         "383": {
           "moveId": 383,
@@ -72226,6 +72408,13 @@
           "proto": "PLAY_ROUGH",
           "type": 18,
           "power": 90
+        },
+        "123": {
+          "moveId": 123,
+          "moveName": "Brick Break",
+          "proto": "BRICK_BREAK",
+          "type": 2,
+          "power": 40
         },
         "284": {
           "moveId": 284,
@@ -78802,6 +78991,13 @@
           "type": 10,
           "power": 70
         },
+        "125": {
+          "moveId": 125,
+          "moveName": "Swift",
+          "proto": "SWIFT",
+          "type": 1,
+          "power": 65
+        },
         "279": {
           "moveId": 279,
           "moveName": "Crunch",
@@ -78927,6 +79123,13 @@
           "proto": "SOLAR_BEAM",
           "type": 12,
           "power": 180
+        },
+        "125": {
+          "moveId": 125,
+          "moveName": "Swift",
+          "proto": "SWIFT",
+          "type": 1,
+          "power": 65
         },
         "270": {
           "moveId": 270,
@@ -82198,6 +82401,13 @@
           "proto": "STOMP",
           "type": 1,
           "power": 50
+        },
+        "353": {
+          "moveId": 353,
+          "moveName": "Psychic Fangs",
+          "proto": "PSYCHIC_FANGS",
+          "type": 14,
+          "power": 25
         }
       },
       "genId": 6,
@@ -84228,6 +84438,13 @@
           "moveName": "Crunch",
           "proto": "CRUNCH",
           "type": 17,
+          "power": 65
+        },
+        "488": {
+          "moveId": 488,
+          "moveName": "Chilling Water",
+          "proto": "CHILLING_WATER",
+          "type": 11,
           "power": 65
         }
       },
@@ -90578,6 +90795,13 @@
           "proto": "SCORCHING_SANDS",
           "type": 5,
           "power": 90
+        },
+        "488": {
+          "moveId": 488,
+          "moveName": "Chilling Water",
+          "proto": "CHILLING_WATER",
+          "type": 11,
+          "power": 65
         }
       },
       "genId": 7,
@@ -90636,6 +90860,13 @@
           "proto": "COUNTER_FAST",
           "type": 2,
           "power": 13
+        },
+        "616": {
+          "moveId": 616,
+          "moveName": "Soak",
+          "proto": "SOAK_FAST",
+          "type": 11,
+          "power": 6
         }
       },
       "chargedMoves": {
@@ -91812,6 +92043,13 @@
         }
       },
       "chargedMoves": {
+        "42": {
+          "moveId": 42,
+          "moveName": "Heat Wave",
+          "proto": "HEAT_WAVE",
+          "type": 10,
+          "power": 95
+        },
         "82": {
           "moveId": 82,
           "moveName": "Dragon Pulse",
@@ -97568,9 +97806,23 @@
           "proto": "SPARK_FAST",
           "type": 13,
           "power": 4
+        },
+        "250": {
+          "moveId": 250,
+          "moveName": "Volt Switch",
+          "proto": "VOLT_SWITCH_FAST",
+          "type": 13,
+          "power": 13
         }
       },
       "chargedMoves": {
+        "26": {
+          "moveId": 26,
+          "moveName": "Dig",
+          "proto": "DIG",
+          "type": 5,
+          "power": 100
+        },
         "78": {
           "moveId": 78,
           "moveName": "Thunder",
@@ -97584,6 +97836,13 @@
           "proto": "CRUNCH",
           "type": 17,
           "power": 65
+        },
+        "353": {
+          "moveId": 353,
+          "moveName": "Psychic Fangs",
+          "proto": "PSYCHIC_FANGS",
+          "type": 14,
+          "power": 25
         }
       },
       "genId": 8,
@@ -108172,6 +108431,13 @@
           "type": 6,
           "power": 65
         },
+        "246": {
+          "moveId": 246,
+          "moveName": "Dynamic Punch",
+          "proto": "DYNAMIC_PUNCH",
+          "type": 2,
+          "power": 85
+        },
         "259": {
           "moveId": 259,
           "moveName": "Rock Blast",
@@ -112089,6 +112355,13 @@
           "proto": "BRAVE_BIRD",
           "type": 3,
           "power": 130
+        },
+        "391": {
+          "moveId": 391,
+          "moveName": "Triple Axel",
+          "proto": "TRIPLE_AXEL",
+          "type": 15,
+          "power": 60
         },
         "471": {
           "moveId": 471,
@@ -121438,7 +121711,9 @@
       "chargedMoves": [
         79,
         32,
-        259
+        259,
+        64,
+        304
       ],
       "eliteChargedMoves": [],
       "types": [
@@ -121502,7 +121777,9 @@
       "chargedMoves": [
         32,
         259,
-        251
+        251,
+        64,
+        123
       ],
       "eliteQuickMoves": [
         368
@@ -125550,7 +125827,8 @@
           "height": 2,
           "weight": 120,
           "firstEnergyCost": 100,
-          "subsequentEnergyCost": 20
+          "subsequentEnergyCost": 20,
+          "specialMove": 509
         }
       ],
       "purificationDust": 3000,
@@ -132163,7 +132441,8 @@
           "height": 2,
           "weight": 120,
           "firstEnergyCost": 100,
-          "subsequentEnergyCost": 20
+          "subsequentEnergyCost": 20,
+          "specialMove": 509
         }
       ],
       "purificationDust": 3000,
@@ -141692,6 +141971,13 @@
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
+    "2278": {
+      "id": 2278,
+      "name": "Event Ticket S25 2026 04",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_04",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
     "2290": {
       "id": 2290,
       "name": "Event Ticket S25 2026 16",
@@ -144248,7 +144534,7 @@
       "id": 506,
       "name": "Moonblast+",
       "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0036_POKEMON_CLEFABLE",
-      "power": 160
+      "power": 192
     },
     "507": {
       "id": 507,
@@ -144264,7 +144550,8 @@
     "509": {
       "id": 509,
       "name": "Chilling Water+",
-      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO"
+      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0080_POKEMON_SLOWBRO",
+      "power": 160
     },
     "510": {
       "id": 510,
@@ -149700,7 +149987,14 @@
       "id": 310,
       "proto": "LC_2026_JP_GREEN",
       "formatted": "2026 Jp Green",
-      "imageUrl": "lc_2026_jp_green"
+      "imageUrl": "lc_2026_jp_green",
+      "cardType": "LOCATION_CARD"
+    },
+    "311": {
+      "id": 311,
+      "proto": "LC_2026_JP_BLUE",
+      "formatted": "2026 Jp Blue",
+      "imageUrl": "lc_2026_jp_blue"
     },
     "312": {
       "id": 312,
