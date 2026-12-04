@@ -66490,103 +66490,205 @@
       "id": 598,
       "name": "Multi Attack Fighting",
       "proto": "MULTI_ATTACK_FIGHTING",
-      "fast": false
+      "fast": false,
+      "type": "Fighting",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "599": {
       "id": 599,
       "name": "Multi Attack Flying",
       "proto": "MULTI_ATTACK_FLYING",
-      "fast": false
+      "fast": false,
+      "type": "Flying",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "600": {
       "id": 600,
       "name": "Multi Attack Poison",
       "proto": "MULTI_ATTACK_POISON",
-      "fast": false
+      "fast": false,
+      "type": "Poison",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "601": {
       "id": 601,
       "name": "Multi Attack Ground",
       "proto": "MULTI_ATTACK_GROUND",
-      "fast": false
+      "fast": false,
+      "type": "Ground",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "602": {
       "id": 602,
       "name": "Multi Attack Rock",
       "proto": "MULTI_ATTACK_ROCK",
-      "fast": false
+      "fast": false,
+      "type": "Rock",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "603": {
       "id": 603,
       "name": "Multi Attack Bug",
       "proto": "MULTI_ATTACK_BUG",
-      "fast": false
+      "fast": false,
+      "type": "Bug",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "604": {
       "id": 604,
       "name": "Multi Attack Ghost",
       "proto": "MULTI_ATTACK_GHOST",
-      "fast": false
+      "fast": false,
+      "type": "Ghost",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "605": {
       "id": 605,
       "name": "Multi Attack Steel",
       "proto": "MULTI_ATTACK_STEEL",
-      "fast": false
+      "fast": false,
+      "type": "Steel",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "606": {
       "id": 606,
       "name": "Multi Attack Fire",
       "proto": "MULTI_ATTACK_FIRE",
-      "fast": false
+      "fast": false,
+      "type": "Fire",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "607": {
       "id": 607,
       "name": "Multi Attack Water",
       "proto": "MULTI_ATTACK_WATER",
-      "fast": false
+      "fast": false,
+      "type": "Water",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "608": {
       "id": 608,
       "name": "Multi Attack Grass",
       "proto": "MULTI_ATTACK_GRASS",
-      "fast": false
+      "fast": false,
+      "type": "Grass",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "609": {
       "id": 609,
       "name": "Multi Attack Electric",
       "proto": "MULTI_ATTACK_ELECTRIC",
-      "fast": false
+      "fast": false,
+      "type": "Electric",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "610": {
       "id": 610,
       "name": "Multi Attack Psychic",
       "proto": "MULTI_ATTACK_PSYCHIC",
-      "fast": false
+      "fast": false,
+      "type": "Psychic",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "611": {
       "id": 611,
       "name": "Multi Attack Ice",
       "proto": "MULTI_ATTACK_ICE",
-      "fast": false
+      "fast": false,
+      "type": "Ice",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "612": {
       "id": 612,
       "name": "Multi Attack Dragon",
       "proto": "MULTI_ATTACK_DRAGON",
-      "fast": false
+      "fast": false,
+      "type": "Dragon",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "613": {
       "id": 613,
       "name": "Multi Attack Dark",
       "proto": "MULTI_ATTACK_DARK",
-      "fast": false
+      "fast": false,
+      "type": "Dark",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "614": {
       "id": 614,
       "name": "Multi Attack Fairy",
       "proto": "MULTI_ATTACK_FAIRY",
-      "fast": false
+      "fast": false,
+      "type": "Fairy",
+      "pvpPower": 75,
+      "pvpEnergyDelta": -40,
+      "power": 125,
+      "durationMs": 3000,
+      "energyDelta": -33
     },
     "615": {
       "id": 615,
