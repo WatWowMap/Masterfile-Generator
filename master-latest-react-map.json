@@ -1235,16 +1235,20 @@
           "isCostume": true
         },
         "3381": {
-          "name": "Gotour 2027 A"
+          "name": "Gotour 2027 A",
+          "isCostume": true
         },
         "3382": {
-          "name": "Gotour 2027 B"
+          "name": "Gotour 2027 B",
+          "isCostume": true
         },
         "3383": {
-          "name": "Gotour 2027 A 02"
+          "name": "Gotour 2027 A 02",
+          "isCostume": true
         },
         "3384": {
-          "name": "Gotour 2027 B 02"
+          "name": "Gotour 2027 B 02",
+          "isCostume": true
         }
       },
       "height": 0.4,
@@ -4566,7 +4570,8 @@
           "name": "Normal"
         },
         "3372": {
-          "name": "Winter 2026 01"
+          "name": "Winter 2026 01",
+          "isCostume": true
         }
       },
       "height": 1,
@@ -7373,7 +7378,21 @@
           ]
         },
         "3370": {
-          "name": "Paldea Winter 2026 01"
+          "name": "Paldea Winter 2026 01",
+          "isCostume": true,
+          "quickMoves": [
+            224,
+            216
+          ],
+          "chargedMoves": [
+            91,
+            26,
+            131
+          ],
+          "types": [
+            4,
+            5
+          ]
         }
       },
       "height": 0.41,
@@ -16724,7 +16743,8 @@
           "name": "Normal"
         },
         "3373": {
-          "name": "Winter 2026 01"
+          "name": "Winter 2026 01",
+          "isCostume": true
         }
       },
       "height": 2,
@@ -34390,7 +34410,8 @@
           "name": "Normal"
         },
         "3371": {
-          "name": "Winter 2026 01"
+          "name": "Winter 2026 01",
+          "isCostume": true
         }
       },
       "height": 1.8,
@@ -36505,6 +36526,7 @@
     "2273": "Event Ticket S24 Nov28 Megaraid",
     "2275": "Event Ticket S25 2026 01",
     "2276": "Event Ticket S25 2026 02",
+    "2277": "Event Ticket S25 2026 03",
     "2278": "Event Ticket S25 2026 04",
     "2290": "Event Ticket S25 2026 16"
   },

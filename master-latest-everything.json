@@ -3624,22 +3624,26 @@
         "3381": {
           "name": "Gotour 2027 A",
           "proto": "PIKACHU_GOTOUR_2027_A",
-          "form": 3381
+          "form": 3381,
+          "isCostume": true
         },
         "3382": {
           "name": "Gotour 2027 B",
           "proto": "PIKACHU_GOTOUR_2027_B",
-          "form": 3382
+          "form": 3382,
+          "isCostume": true
         },
         "3383": {
           "name": "Gotour 2027 A 02",
           "proto": "PIKACHU_GOTOUR_2027_A_02",
-          "form": 3383
+          "form": 3383,
+          "isCostume": true
         },
         "3384": {
           "name": "Gotour 2027 B 02",
           "proto": "PIKACHU_GOTOUR_2027_B_02",
-          "form": 3384
+          "form": 3384,
+          "isCostume": true
         }
       },
       "stats": {
@@ -15220,7 +15224,16 @@
         "3372": {
           "name": "Winter 2026 01",
           "proto": "TANGELA_WINTER_2026_01",
-          "form": 3372
+          "form": 3372,
+          "isCostume": true,
+          "evolutions": {
+            "465": {
+              "pokemon": 465,
+              "form": 3373,
+              "candyCost": 100,
+              "itemRequirement": "Sinnoh Stone"
+            }
+          }
         }
       },
       "stats": {
@@ -24856,7 +24869,66 @@
         "3370": {
           "name": "Paldea Winter 2026 01",
           "proto": "WOOPER_PALDEA_WINTER_2026_01",
-          "form": 3370
+          "form": 3370,
+          "isCostume": true,
+          "height": 0.41,
+          "weight": 11,
+          "quickMoves": {
+            "216": {
+              "moveId": 216,
+              "moveName": "Mud Shot",
+              "proto": "MUD_SHOT_FAST",
+              "type": 5,
+              "power": 4
+            },
+            "224": {
+              "moveId": 224,
+              "moveName": "Poison Jab",
+              "proto": "POISON_JAB_FAST",
+              "type": 4,
+              "power": 13
+            }
+          },
+          "chargedMoves": {
+            "26": {
+              "moveId": 26,
+              "moveName": "Dig",
+              "proto": "DIG",
+              "type": 5,
+              "power": 100
+            },
+            "91": {
+              "moveId": 91,
+              "moveName": "Sludge Wave",
+              "proto": "SLUDGE_WAVE",
+              "type": 4,
+              "power": 105
+            },
+            "131": {
+              "moveId": 131,
+              "moveName": "Body Slam",
+              "proto": "BODY_SLAM",
+              "type": 1,
+              "power": 50
+            }
+          },
+          "types": {
+            "4": {
+              "typeId": 4,
+              "typeName": "Poison"
+            },
+            "5": {
+              "typeId": 5,
+              "typeName": "Ground"
+            }
+          },
+          "evolutions": {
+            "980": {
+              "pokemon": 980,
+              "form": 3371,
+              "candyCost": 50
+            }
+          }
         }
       },
       "stats": {
@@ -56330,7 +56402,8 @@
         "3373": {
           "name": "Winter 2026 01",
           "proto": "TANGROWTH_WINTER_2026_01",
-          "form": 3373
+          "form": 3373,
+          "isCostume": true
         }
       },
       "stats": {
@@ -90978,7 +91051,14 @@
             "773": {
               "pokemon": 773,
               "form": 2689,
-              "candyCost": 200
+              "candyCost": 50,
+              "questRequirement": {
+                "questType": 34,
+                "target": 20,
+                "assetsRef": "challenge_buddy_affection_plural",
+                "i18n": "Earn {{amount}} hearts with your buddy",
+                "translated": "Earn 20 hearts with your buddy"
+              }
             }
           }
         }
@@ -91006,7 +91086,14 @@
         "773": {
           "pokemon": 773,
           "form": 2689,
-          "candyCost": 200
+          "candyCost": 50,
+          "questRequirement": {
+            "questType": 34,
+            "target": 20,
+            "assetsRef": "challenge_buddy_affection_plural",
+            "i18n": "Earn {{amount}} hearts with your buddy",
+            "translated": "Earn 20 hearts with your buddy"
+          }
         }
       },
       "little": true
@@ -113110,7 +113197,8 @@
         "3371": {
           "name": "Winter 2026 01",
           "proto": "CLODSIRE_WINTER_2026_01",
-          "form": 3371
+          "form": 3371,
+          "isCostume": true
         }
       },
       "stats": {
@@ -136722,7 +136810,8 @@
         {
           "evoId": 773,
           "formId": 2689,
-          "candyCost": 200
+          "candyCost": 50,
+          "questRequirement": "SILVALLY_EVOLUTION_QUEST"
         }
       ]
     },
@@ -138791,22 +138880,62 @@
     "3370": {
       "formName": "Paldea Winter 2026 01",
       "proto": "WOOPER_PALDEA_WINTER_2026_01",
-      "formId": 3370
+      "formId": 3370,
+      "isCostume": true,
+      "height": 0.41,
+      "weight": 11,
+      "quickMoves": [
+        224,
+        216
+      ],
+      "chargedMoves": [
+        91,
+        26,
+        131
+      ],
+      "types": [
+        4,
+        5
+      ],
+      "evolutions": [
+        {
+          "evoId": 980,
+          "formId": 3371,
+          "candyCost": 50
+        }
+      ],
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "3371": {
       "formName": "Winter 2026 01",
       "proto": "CLODSIRE_WINTER_2026_01",
-      "formId": 3371
+      "formId": 3371,
+      "isCostume": true
     },
     "3372": {
       "formName": "Winter 2026 01",
       "proto": "TANGELA_WINTER_2026_01",
-      "formId": 3372
+      "formId": 3372,
+      "isCostume": true,
+      "evolutions": [
+        {
+          "evoId": 465,
+          "formId": 3373,
+          "candyCost": 100,
+          "itemRequirement": 1106
+        }
+      ],
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "3373": {
       "formName": "Winter 2026 01",
       "proto": "TANGROWTH_WINTER_2026_01",
-      "formId": 3373
+      "formId": 3373,
+      "isCostume": true,
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "3375": {
       "formName": "Anniversary 2026 Philippine 01",
@@ -138848,22 +138977,34 @@
     "3381": {
       "formName": "Gotour 2027 A",
       "proto": "PIKACHU_GOTOUR_2027_A",
-      "formId": 3381
+      "formId": 3381,
+      "isCostume": true,
+      "eliteQuickMoves": [],
+      "eliteChargedMoves": []
     },
     "3382": {
       "formName": "Gotour 2027 B",
       "proto": "PIKACHU_GOTOUR_2027_B",
-      "formId": 3382
+      "formId": 3382,
+      "isCostume": true,
+      "eliteQuickMoves": [],
+      "eliteChargedMoves": []
     },
     "3383": {
       "formName": "Gotour 2027 A 02",
       "proto": "PIKACHU_GOTOUR_2027_A_02",
-      "formId": 3383
+      "formId": 3383,
+      "isCostume": true,
+      "eliteQuickMoves": [],
+      "eliteChargedMoves": []
     },
     "3384": {
       "formName": "Gotour 2027 B 02",
       "proto": "PIKACHU_GOTOUR_2027_B_02",
-      "formId": 3384
+      "formId": 3384,
+      "isCostume": true,
+      "eliteQuickMoves": [],
+      "eliteChargedMoves": []
     }
   },
   "types": {
@@ -141968,6 +142109,13 @@
       "id": 2276,
       "name": "Event Ticket S25 2026 02",
       "proto": "ITEM_EVENT_TICKET_S25_2026_02",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2277": {
+      "id": 2277,
+      "name": "Event Ticket S25 2026 03",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_03",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },

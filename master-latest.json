@@ -1802,19 +1802,23 @@
         },
         "3381": {
           "name": "Gotour 2027 A",
-          "proto": "PIKACHU_GOTOUR_2027_A"
+          "proto": "PIKACHU_GOTOUR_2027_A",
+          "is_costume": true
         },
         "3382": {
           "name": "Gotour 2027 B",
-          "proto": "PIKACHU_GOTOUR_2027_B"
+          "proto": "PIKACHU_GOTOUR_2027_B",
+          "is_costume": true
         },
         "3383": {
           "name": "Gotour 2027 A 02",
-          "proto": "PIKACHU_GOTOUR_2027_A_02"
+          "proto": "PIKACHU_GOTOUR_2027_A_02",
+          "is_costume": true
         },
         "3384": {
           "name": "Gotour 2027 B 02",
-          "proto": "PIKACHU_GOTOUR_2027_B_02"
+          "proto": "PIKACHU_GOTOUR_2027_B_02",
+          "is_costume": true
         }
       },
       "attack": 112,
@@ -6864,7 +6868,14 @@
         },
         "3372": {
           "name": "Winter 2026 01",
-          "proto": "TANGELA_WINTER_2026_01"
+          "proto": "TANGELA_WINTER_2026_01",
+          "is_costume": true,
+          "evolutions": [
+            {
+              "pokemon": 465,
+              "form": 3373
+            }
+          ]
         }
       },
       "attack": 183,
@@ -11046,7 +11057,29 @@
         },
         "3370": {
           "name": "Paldea Winter 2026 01",
-          "proto": "WOOPER_PALDEA_WINTER_2026_01"
+          "proto": "WOOPER_PALDEA_WINTER_2026_01",
+          "is_costume": true,
+          "height": 0.41,
+          "weight": 11,
+          "quick_moves": [
+            "Poison Jab",
+            "Mud Shot"
+          ],
+          "charged_moves": [
+            "Sludge Wave",
+            "Dig",
+            "Body Slam"
+          ],
+          "types": [
+            "Poison",
+            "Ground"
+          ],
+          "evolutions": [
+            {
+              "pokemon": 980,
+              "form": 3371
+            }
+          ]
         }
       },
       "attack": 75,
@@ -24686,7 +24719,8 @@
         },
         "3373": {
           "name": "Winter 2026 01",
-          "proto": "TANGROWTH_WINTER_2026_01"
+          "proto": "TANGROWTH_WINTER_2026_01",
+          "is_costume": true
         }
       },
       "attack": 207,
@@ -50158,7 +50192,8 @@
         },
         "3371": {
           "name": "Winter 2026 01",
-          "proto": "CLODSIRE_WINTER_2026_01"
+          "proto": "CLODSIRE_WINTER_2026_01",
+          "is_costume": true
         }
       },
       "attack": 127,
@@ -54005,6 +54040,12 @@
     "2276": {
       "name": "Event Ticket S25 2026 02",
       "proto": "ITEM_EVENT_TICKET_S25_2026_02",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2277": {
+      "name": "Event Ticket S25 2026 03",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_03",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },

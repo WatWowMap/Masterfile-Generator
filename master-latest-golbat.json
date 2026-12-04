@@ -5719,7 +5719,14 @@
             }
           ]
         },
-        "3372": {}
+        "3372": {
+          "evolutions": [
+            {
+              "pokemon": 465,
+              "form": 3373
+            }
+          ]
+        }
       },
       "size_settings": {
         "xxsLowerBound": 0.49,
@@ -9252,7 +9259,29 @@
             }
           ]
         },
-        "3370": {}
+        "3370": {
+          "height": 0.41,
+          "weight": 11,
+          "quick_moves": [
+            224,
+            216
+          ],
+          "charged_moves": [
+            91,
+            26,
+            131
+          ],
+          "types": [
+            4,
+            5
+          ],
+          "evolutions": [
+            {
+              "pokemon": 980,
+              "form": 3371
+            }
+          ]
+        }
       },
       "size_settings": {
         "xxsLowerBound": 0.2009,
