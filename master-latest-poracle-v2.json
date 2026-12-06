@@ -53060,6 +53060,27 @@
         }
       ]
     },
+    "761_3385": {
+      "name": "Bounsweet",
+      "id": 761,
+      "types": [
+        {
+          "id": 12,
+          "name": "Grass"
+        }
+      ],
+      "form": {
+        "name": "Feb 2027",
+        "id": 3385
+      },
+      "stats": {
+        "baseAttack": 55,
+        "baseDefense": 69,
+        "baseStamina": 123
+      },
+      "thirdMoveStardust": 10000,
+      "thirdMoveCandy": 25
+    },
     "762_0": {
       "name": "Steenee",
       "id": 762,
@@ -53116,6 +53137,27 @@
         }
       ]
     },
+    "762_3386": {
+      "name": "Steenee",
+      "id": 762,
+      "types": [
+        {
+          "id": 12,
+          "name": "Grass"
+        }
+      ],
+      "form": {
+        "name": "Feb 2027",
+        "id": 3386
+      },
+      "stats": {
+        "baseAttack": 78,
+        "baseDefense": 94,
+        "baseStamina": 141
+      },
+      "thirdMoveStardust": 10000,
+      "thirdMoveCandy": 25
+    },
     "763_0": {
       "name": "Tsareena",
       "id": 763,
@@ -53149,6 +53191,27 @@
       "form": {
         "name": "Normal",
         "id": 3111
+      },
+      "stats": {
+        "baseAttack": 222,
+        "baseDefense": 195,
+        "baseStamina": 176
+      },
+      "thirdMoveStardust": 10000,
+      "thirdMoveCandy": 25
+    },
+    "763_3387": {
+      "name": "Tsareena",
+      "id": 763,
+      "types": [
+        {
+          "id": 12,
+          "name": "Grass"
+        }
+      ],
+      "form": {
+        "name": "Feb 2027",
+        "id": 3387
       },
       "stats": {
         "baseAttack": 222,
@@ -77276,7 +77339,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "None",
@@ -79030,6 +79096,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Kowtow Cleave",
         "move_616": "Soak",
+        "move_617": "Armor Cannon",
         "move_619": "Rock Slide+"
       },
       "items": {
@@ -86738,7 +86805,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "Keiner",
@@ -88492,6 +88562,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Kniefallspalter",
         "move_616": "Überflutung",
+        "move_617": "Armor Cannon",
         "move_619": "Steinhagel+"
       },
       "items": {
@@ -96167,7 +96238,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "Ninguno",
@@ -97921,6 +97995,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Genufendiente",
         "move_616": "Empapar",
+        "move_617": "Armor Cannon",
         "move_619": "Avalancha+"
       },
       "items": {
@@ -106839,7 +106914,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "Aucun",
@@ -108593,6 +108671,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Génusection",
         "move_616": "Détrempage",
+        "move_617": "Armor Cannon",
         "move_619": "Éboulement +"
       },
       "items": {
@@ -116257,7 +116336,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "Nessuno",
@@ -118011,6 +118093,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Genufendente",
         "move_616": "Inondazione",
+        "move_617": "Armor Cannon",
         "move_619": "Frana+"
       },
       "items": {
@@ -129151,7 +129234,10 @@
         "form_3381": "Gotour 2027 A",
         "form_3382": "Gotour 2027 B",
         "form_3383": "Gotour 2027 A 02",
-        "form_3384": "Gotour 2027 B 02"
+        "form_3384": "Gotour 2027 B 02",
+        "form_3385": "Feb 2027",
+        "form_3386": "Feb 2027",
+        "form_3387": "Feb 2027"
       },
       "descriptions": {
         "desc_0": "Нет",
@@ -130905,6 +130991,7 @@
         "move_614": "Multi Attack Fairy",
         "move_615": "Предательский Удар",
         "move_616": "Замачивание",
+        "move_617": "Armor Cannon",
         "move_619": "Сдвиг Скалы+"
       },
       "items": {

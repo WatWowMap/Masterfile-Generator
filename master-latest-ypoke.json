@@ -5836,7 +5836,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -5936,7 +5936,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -13477,7 +13477,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -46247,6 +46247,10 @@
               "candyCost": 25
             }
           ]
+        },
+        "3385": {
+          "formName": "Feb 2027",
+          "formId": 3385
         }
       },
       "stats": {
@@ -46303,6 +46307,10 @@
               "candyCost": 100
             }
           ]
+        },
+        "3386": {
+          "formName": "Feb 2027",
+          "formId": 3386
         }
       },
       "stats": {
@@ -46358,6 +46366,10 @@
         "3111": {
           "formName": "Normal",
           "formId": 3111
+        },
+        "3387": {
+          "formName": "Feb 2027",
+          "formId": 3387
         }
       },
       "stats": {
@@ -66713,6 +66725,12 @@
       "power": 6,
       "durationMs": 1000,
       "energyDelta": 18
+    },
+    "617": {
+      "id": 617,
+      "name": "Armor Cannon",
+      "proto": "ARMOR_CANNON",
+      "fast": false
     },
     "619": {
       "id": 619,

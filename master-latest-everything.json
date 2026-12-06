@@ -10876,7 +10876,7 @@
       "misc": {
         "buddyGroupNumber": 2,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
+        "buddyMegaEnergy": 75,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -11095,7 +11095,7 @@
       "misc": {
         "buddyGroupNumber": 3,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
+        "buddyMegaEnergy": 75,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -25546,7 +25546,7 @@
       "misc": {
         "buddyGroupNumber": 3,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
+        "buddyMegaEnergy": 75,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -89912,6 +89912,11 @@
               "candyCost": 25
             }
           }
+        },
+        "3385": {
+          "name": "Feb 2027",
+          "proto": "BOUNSWEET_FEB_2027",
+          "form": 3385
         }
       },
       "stats": {
@@ -90018,6 +90023,11 @@
               "candyCost": 100
             }
           }
+        },
+        "3386": {
+          "name": "Feb 2027",
+          "proto": "STEENEE_FEB_2027",
+          "form": 3386
         }
       },
       "stats": {
@@ -90134,6 +90144,11 @@
           "name": "Normal",
           "proto": "TSAREENA_NORMAL",
           "form": 3111
+        },
+        "3387": {
+          "name": "Feb 2027",
+          "proto": "TSAREENA_FEB_2027",
+          "form": 3387
         }
       },
       "stats": {
@@ -139005,6 +139020,21 @@
       "isCostume": true,
       "eliteQuickMoves": [],
       "eliteChargedMoves": []
+    },
+    "3385": {
+      "formName": "Feb 2027",
+      "proto": "BOUNSWEET_FEB_2027",
+      "formId": 3385
+    },
+    "3386": {
+      "formName": "Feb 2027",
+      "proto": "STEENEE_FEB_2027",
+      "formId": 3386
+    },
+    "3387": {
+      "formName": "Feb 2027",
+      "proto": "TSAREENA_FEB_2027",
+      "formId": 3387
     }
   },
   "types": {
@@ -145260,6 +145290,11 @@
       "name": "Soak",
       "proto": "SOAK_FAST",
       "power": 6
+    },
+    "617": {
+      "id": 617,
+      "name": "Armor Cannon",
+      "proto": "ARMOR_CANNON"
     },
     "619": {
       "id": 619,

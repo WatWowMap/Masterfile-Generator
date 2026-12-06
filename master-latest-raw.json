@@ -6398,7 +6398,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -6490,7 +6490,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -15782,7 +15782,7 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
+      "buddyMegaEnergy": 75,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -58273,7 +58273,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3109
+        3109,
+        3385
       ],
       "sizeSettings": [
         {
@@ -58347,7 +58348,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3110
+        3110,
+        3386
       ],
       "sizeSettings": [
         {
@@ -58426,7 +58428,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3111
+        3111,
+        3387
       ],
       "sizeSettings": [
         {
@@ -96021,6 +96024,21 @@
       "isCostume": true,
       "eliteQuickMoves": [],
       "eliteChargedMoves": []
+    },
+    "3385": {
+      "formName": "Feb 2027",
+      "proto": "BOUNSWEET_FEB_2027",
+      "formId": 3385
+    },
+    "3386": {
+      "formName": "Feb 2027",
+      "proto": "STEENEE_FEB_2027",
+      "formId": 3386
+    },
+    "3387": {
+      "formName": "Feb 2027",
+      "proto": "TSAREENA_FEB_2027",
+      "formId": 3387
     }
   },
   "types": {
@@ -104500,6 +104518,12 @@
       "power": 6,
       "durationMs": 1000,
       "energyDelta": 18
+    },
+    "617": {
+      "moveId": 617,
+      "moveName": "Armor Cannon",
+      "proto": "ARMOR_CANNON",
+      "fast": false
     },
     "619": {
       "moveId": 619,
