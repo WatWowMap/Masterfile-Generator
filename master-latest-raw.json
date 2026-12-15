@@ -57226,7 +57226,15 @@
       "thirdMoveCandy": 75,
       "gymDefenderEligible": true,
       "tradable": true,
-      "transferable": true
+      "transferable": true,
+      "ibfc": {
+        "defaultForms": [
+          2687
+        ],
+        "alternateForms": [
+          2688
+        ]
+      }
     },
     "747": {
       "pokemonName": "Mareanie",
@@ -103731,7 +103739,7 @@
         "targetAttackStatStageChange": -1,
         "buffActivationChance": 0.1
       },
-      "power": 192,
+      "power": 160,
       "durationMs": 4000,
       "energyDelta": -100
     },
