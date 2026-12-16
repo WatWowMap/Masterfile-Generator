@@ -23010,7 +23010,6 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -23076,7 +23075,6 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -29526,12 +29524,21 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
       "tradable": true,
       "transferable": true,
+      "tempEvolutions": {
+        "1": {
+          "tempEvoId": 1,
+          "stats": {
+            "attack": 289,
+            "defense": 194,
+            "stamina": 172
+          }
+        }
+      },
       "purificationDust": 3000,
       "purificationCandy": 3
     },
@@ -60589,6 +60596,10 @@
       "name": "Event Ticket S25 2026 04",
       "type": "Global Event Ticket"
     },
+    "2280": {
+      "name": "Event Ticket S25 2026 06",
+      "type": "Global Event Ticket"
+    },
     "2290": {
       "name": "Event Ticket S25 2026 16",
       "type": "Global Event Ticket"
@@ -66244,9 +66255,15 @@
     },
     "555": {
       "id": 555,
-      "name": "Vm Move Temp Evolution Mega V0478 Pokemon Froslass",
+      "name": "Weather Ball Ice+",
       "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS",
-      "fast": false
+      "fast": false,
+      "type": "Ice",
+      "pvpPower": 50,
+      "pvpEnergyDelta": -35,
+      "power": 125,
+      "durationMs": 1500,
+      "energyDelta": -100
     },
     "556": {
       "id": 556,

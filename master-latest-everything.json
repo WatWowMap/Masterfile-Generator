@@ -45084,7 +45084,6 @@
       "misc": {
         "buddyGroupNumber": 2,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -45207,7 +45206,6 @@
       "misc": {
         "buddyGroupNumber": 3,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -57773,7 +57771,6 @@
       "misc": {
         "buddyGroupNumber": 2,
         "buddyDistance": 3,
-        "buddyMegaEnergy": 15,
         "thirdMoveStardust": 50000,
         "thirdMoveCandy": 50,
         "gymDefenderEligible": true,
@@ -57788,7 +57785,10 @@
             "defense": 194,
             "stamina": 172
           },
-          "unreleased": true
+          "height": 2.6,
+          "weight": 29.6,
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
       }
     },
@@ -128867,17 +128867,21 @@
       "formName": "Normal",
       "proto": "FROSLASS_NORMAL",
       "formId": 1844,
-      "purificationDust": 3000,
-      "purificationCandy": 3,
       "tempEvolutions": [
         {
           "tempEvoId": 1,
           "attack": 289,
           "defense": 194,
           "stamina": 172,
-          "unreleased": true
+          "height": 2.6,
+          "weight": 29.6,
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60,
+          "specialMove": 555
         }
-      ]
+      ],
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "1847": {
       "formName": "Normal",
@@ -142156,6 +142160,13 @@
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
+    "2280": {
+      "id": 2280,
+      "name": "Event Ticket S25 2026 06",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_06",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
     "2290": {
       "id": 2290,
       "name": "Event Ticket S25 2026 16",
@@ -145102,7 +145113,8 @@
     "555": {
       "id": 555,
       "name": "Weather Ball+",
-      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
+      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS",
+      "power": 125
     },
     "556": {
       "id": 556,

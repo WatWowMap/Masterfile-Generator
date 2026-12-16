@@ -33070,7 +33070,8 @@
             "baseDefense": 194,
             "baseStamina": 172
           },
-          "unreleased": true
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
       ]
     },
@@ -33106,7 +33107,8 @@
             "baseDefense": 194,
             "baseStamina": 172
           },
-          "unreleased": true
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
       ]
     },
@@ -70546,6 +70548,9 @@
     "2278": {
       "name": "Event Ticket S25 2026 04"
     },
+    "2280": {
+      "name": "Event Ticket S25 2026 06"
+    },
     "2290": {
       "name": "Event Ticket S25 2026 16"
     },
@@ -72201,6 +72206,10 @@
     "547": {
       "name": "Brave Bird+",
       "type": "Flying"
+    },
+    "555": {
+      "name": "Weather Ball+",
+      "type": "Ice"
     },
     "564": {
       "name": "Ominous Wind+",

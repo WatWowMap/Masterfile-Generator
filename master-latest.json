@@ -25278,7 +25278,8 @@
           "attack": 289,
           "defense": 194,
           "stamina": 172,
-          "unreleased": true
+          "height": 2.6,
+          "weight": 29.6
         }
       }
     },
@@ -54067,6 +54068,12 @@
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
+    "2280": {
+      "name": "Event Ticket S25 2026 06",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_06",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
     "2290": {
       "name": "Event Ticket S25 2026 16",
       "proto": "ITEM_EVENT_TICKET_S25_2026_16",
@@ -56900,8 +56907,10 @@
       "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0475_POKEMON_GALLADE"
     },
     "555": {
-      "name": "Vm Move Temp Evolution Mega V0478 Pokemon Froslass",
-      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS"
+      "name": "Weather Ball Ice+",
+      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS",
+      "type": "Ice",
+      "power": 125
     },
     "556": {
       "name": "Vm Move Temp Evolution Mega V0485 Pokemon Heatran",
