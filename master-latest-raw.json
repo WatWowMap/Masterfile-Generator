@@ -98453,10 +98453,24 @@
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
+    "2279": {
+      "itemId": 2279,
+      "itemName": "Event Ticket S25 2026 05",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_05",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
     "2280": {
       "itemId": 2280,
       "itemName": "Event Ticket S25 2026 06",
       "proto": "ITEM_EVENT_TICKET_S25_2026_06",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2281": {
+      "itemId": 2281,
+      "itemName": "Event Ticket S25 2026 07",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_07",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
@@ -104685,7 +104699,17 @@
       "moveId": 617,
       "moveName": "Armor Cannon",
       "proto": "ARMOR_CANNON",
-      "fast": false
+      "fast": false,
+      "type": 10,
+      "pvpPower": 90,
+      "pvpEnergyDelta": -40,
+      "pvpBuffs": {
+        "attackerDefenseStatStageChange": -2,
+        "buffActivationChance": 1
+      },
+      "power": 160,
+      "durationMs": 1500,
+      "energyDelta": -100
     },
     "619": {
       "moveId": 619,

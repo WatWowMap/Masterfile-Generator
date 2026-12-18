@@ -60596,8 +60596,16 @@
       "name": "Event Ticket S25 2026 04",
       "type": "Global Event Ticket"
     },
+    "2279": {
+      "name": "Event Ticket S25 2026 05",
+      "type": "Global Event Ticket"
+    },
     "2280": {
       "name": "Event Ticket S25 2026 06",
+      "type": "Global Event Ticket"
+    },
+    "2281": {
+      "name": "Event Ticket S25 2026 07",
       "type": "Global Event Ticket"
     },
     "2290": {
@@ -66832,7 +66840,18 @@
       "id": 617,
       "name": "Armor Cannon",
       "proto": "ARMOR_CANNON",
-      "fast": false
+      "fast": false,
+      "type": "Fire",
+      "pvpPower": 90,
+      "pvpEnergyDelta": -40,
+      "pvpBuffs": [
+        {
+          "buffActivationChance": 1
+        }
+      ],
+      "power": 160,
+      "durationMs": 1500,
+      "energyDelta": -100
     },
     "619": {
       "id": 619,
