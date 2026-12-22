@@ -91131,12 +91131,33 @@
           "type": 17,
           "power": 6
         },
-        "221": {
-          "moveId": 221,
-          "moveName": "Tackle",
-          "proto": "TACKLE_FAST",
-          "type": 1,
-          "power": 5
+        "213": {
+          "moveId": 213,
+          "moveName": "Shadow Claw",
+          "proto": "SHADOW_CLAW_FAST",
+          "type": 8,
+          "power": 6
+        },
+        "240": {
+          "moveId": 240,
+          "moveName": "Fire Fang",
+          "proto": "FIRE_FANG_FAST",
+          "type": 10,
+          "power": 13
+        },
+        "255": {
+          "moveId": 255,
+          "moveName": "Air Slash",
+          "proto": "AIR_SLASH_FAST",
+          "type": 3,
+          "power": 12
+        },
+        "278": {
+          "moveId": 278,
+          "moveName": "Snarl",
+          "proto": "SNARL_FAST",
+          "type": 17,
+          "power": 11
         },
         "282": {
           "moveId": 282,
@@ -91144,15 +91165,71 @@
           "proto": "TAKE_DOWN_FAST",
           "type": 1,
           "power": 7
+        },
+        "326": {
+          "moveId": 326,
+          "moveName": "Thunder Fang",
+          "proto": "THUNDER_FANG_FAST",
+          "type": 13,
+          "power": 10
+        },
+        "327": {
+          "moveId": 327,
+          "moveName": "Ice Fang",
+          "proto": "ICE_FANG_FAST",
+          "type": 15,
+          "power": 12
+        },
+        "402": {
+          "moveId": 402,
+          "moveName": "Metal Sound",
+          "proto": "METAL_SOUND_FAST",
+          "type": 9,
+          "power": 4
         }
       },
       "chargedMoves": {
+        "24": {
+          "moveId": 24,
+          "moveName": "Flamethrower",
+          "proto": "FLAMETHROWER",
+          "type": 10,
+          "power": 65
+        },
+        "39": {
+          "moveId": 39,
+          "moveName": "Ice Beam",
+          "proto": "ICE_BEAM",
+          "type": 15,
+          "power": 95
+        },
         "45": {
           "moveId": 45,
           "moveName": "Aerial Ace",
           "proto": "AERIAL_ACE",
           "type": 3,
           "power": 55
+        },
+        "50": {
+          "moveId": 50,
+          "moveName": "Poison Fang",
+          "proto": "POISON_FANG",
+          "type": 4,
+          "power": 30
+        },
+        "64": {
+          "moveId": 64,
+          "moveName": "Rock Slide",
+          "proto": "ROCK_SLIDE",
+          "type": 6,
+          "power": 75
+        },
+        "70": {
+          "moveId": 70,
+          "moveName": "Shadow Ball",
+          "proto": "SHADOW_BALL",
+          "type": 8,
+          "power": 100
         },
         "74": {
           "moveId": 74,
@@ -91161,6 +91238,20 @@
           "type": 9,
           "power": 60
         },
+        "79": {
+          "moveId": 79,
+          "moveName": "Thunderbolt",
+          "proto": "THUNDERBOLT",
+          "type": 13,
+          "power": 80
+        },
+        "83": {
+          "moveId": 83,
+          "moveName": "Dragon Claw",
+          "proto": "DRAGON_CLAW",
+          "type": 16,
+          "power": 45
+        },
         "100": {
           "moveId": 100,
           "moveName": "X-Scissor",
@@ -91168,12 +91259,33 @@
           "type": 7,
           "power": 45
         },
+        "279": {
+          "moveId": 279,
+          "moveName": "Crunch",
+          "proto": "CRUNCH",
+          "type": 17,
+          "power": 65
+        },
+        "284": {
+          "moveId": 284,
+          "moveName": "Surf",
+          "proto": "SURF",
+          "type": 11,
+          "power": 60
+        },
         "344": {
           "moveId": 344,
           "moveName": "Tri Attack",
           "proto": "TRI_ATTACK",
           "type": 1,
           "power": 75
+        },
+        "353": {
+          "moveId": 353,
+          "moveName": "Psychic Fangs",
+          "proto": "PSYCHIC_FANGS",
+          "type": 14,
+          "power": 25
         }
       },
       "genId": 7,
@@ -91193,6 +91305,113 @@
           "name": "Type: Bug",
           "proto": "SILVALLY_BUG",
           "form": 2690,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "603": {
+              "moveId": 603,
+              "moveName": "Multi Attack Bug",
+              "proto": "MULTI_ATTACK_BUG",
+              "type": 7,
+              "power": 125
+            }
+          },
           "types": {
             "7": {
               "typeId": 7,
@@ -91204,6 +91423,113 @@
           "name": "Type: Dark",
           "proto": "SILVALLY_DARK",
           "form": 2691,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "613": {
+              "moveId": 613,
+              "moveName": "Multi Attack Dark",
+              "proto": "MULTI_ATTACK_DARK",
+              "type": 17,
+              "power": 125
+            }
+          },
           "types": {
             "17": {
               "typeId": 17,
@@ -91215,6 +91541,113 @@
           "name": "Type: Dragon",
           "proto": "SILVALLY_DRAGON",
           "form": 2692,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "612": {
+              "moveId": 612,
+              "moveName": "Multi Attack Dragon",
+              "proto": "MULTI_ATTACK_DRAGON",
+              "type": 16,
+              "power": 125
+            }
+          },
           "types": {
             "16": {
               "typeId": 16,
@@ -91226,6 +91659,113 @@
           "name": "Type: Electric",
           "proto": "SILVALLY_ELECTRIC",
           "form": 2693,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "609": {
+              "moveId": 609,
+              "moveName": "Multi Attack Electric",
+              "proto": "MULTI_ATTACK_ELECTRIC",
+              "type": 13,
+              "power": 125
+            }
+          },
           "types": {
             "13": {
               "typeId": 13,
@@ -91237,6 +91777,113 @@
           "name": "Type: Fairy",
           "proto": "SILVALLY_FAIRY",
           "form": 2694,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "614": {
+              "moveId": 614,
+              "moveName": "Multi Attack Fairy",
+              "proto": "MULTI_ATTACK_FAIRY",
+              "type": 18,
+              "power": 125
+            }
+          },
           "types": {
             "18": {
               "typeId": 18,
@@ -91248,6 +91895,113 @@
           "name": "Type: Fighting",
           "proto": "SILVALLY_FIGHTING",
           "form": 2695,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "598": {
+              "moveId": 598,
+              "moveName": "Multi Attack Fighting",
+              "proto": "MULTI_ATTACK_FIGHTING",
+              "type": 2,
+              "power": 125
+            }
+          },
           "types": {
             "2": {
               "typeId": 2,
@@ -91259,6 +92013,113 @@
           "name": "Type: Fire",
           "proto": "SILVALLY_FIRE",
           "form": 2696,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "606": {
+              "moveId": 606,
+              "moveName": "Multi Attack Fire",
+              "proto": "MULTI_ATTACK_FIRE",
+              "type": 10,
+              "power": 125
+            }
+          },
           "types": {
             "10": {
               "typeId": 10,
@@ -91270,6 +92131,113 @@
           "name": "Type: Flying",
           "proto": "SILVALLY_FLYING",
           "form": 2697,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "599": {
+              "moveId": 599,
+              "moveName": "Multi Attack Flying",
+              "proto": "MULTI_ATTACK_FLYING",
+              "type": 3,
+              "power": 125
+            }
+          },
           "types": {
             "3": {
               "typeId": 3,
@@ -91281,6 +92249,113 @@
           "name": "Type: Ghost",
           "proto": "SILVALLY_GHOST",
           "form": 2698,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "604": {
+              "moveId": 604,
+              "moveName": "Multi Attack Ghost",
+              "proto": "MULTI_ATTACK_GHOST",
+              "type": 8,
+              "power": 125
+            }
+          },
           "types": {
             "8": {
               "typeId": 8,
@@ -91292,6 +92367,113 @@
           "name": "Type: Grass",
           "proto": "SILVALLY_GRASS",
           "form": 2699,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "608": {
+              "moveId": 608,
+              "moveName": "Multi Attack Grass",
+              "proto": "MULTI_ATTACK_GRASS",
+              "type": 12,
+              "power": 125
+            }
+          },
           "types": {
             "12": {
               "typeId": 12,
@@ -91303,6 +92485,113 @@
           "name": "Type: Ground",
           "proto": "SILVALLY_GROUND",
           "form": 2700,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "601": {
+              "moveId": 601,
+              "moveName": "Multi Attack Ground",
+              "proto": "MULTI_ATTACK_GROUND",
+              "type": 5,
+              "power": 125
+            }
+          },
           "types": {
             "5": {
               "typeId": 5,
@@ -91314,6 +92603,113 @@
           "name": "Type: Ice",
           "proto": "SILVALLY_ICE",
           "form": 2701,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "611": {
+              "moveId": 611,
+              "moveName": "Multi Attack Ice",
+              "proto": "MULTI_ATTACK_ICE",
+              "type": 15,
+              "power": 125
+            }
+          },
           "types": {
             "15": {
               "typeId": 15,
@@ -91325,6 +92721,113 @@
           "name": "Type: Poison",
           "proto": "SILVALLY_POISON",
           "form": 2702,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "600": {
+              "moveId": 600,
+              "moveName": "Multi Attack Poison",
+              "proto": "MULTI_ATTACK_POISON",
+              "type": 4,
+              "power": 125
+            }
+          },
           "types": {
             "4": {
               "typeId": 4,
@@ -91336,6 +92839,113 @@
           "name": "Type: Psychic",
           "proto": "SILVALLY_PSYCHIC",
           "form": 2703,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "610": {
+              "moveId": 610,
+              "moveName": "Multi Attack Psychic",
+              "proto": "MULTI_ATTACK_PSYCHIC",
+              "type": 14,
+              "power": 125
+            }
+          },
           "types": {
             "14": {
               "typeId": 14,
@@ -91347,6 +92957,113 @@
           "name": "Type: Rock",
           "proto": "SILVALLY_ROCK",
           "form": 2704,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "602": {
+              "moveId": 602,
+              "moveName": "Multi Attack Rock",
+              "proto": "MULTI_ATTACK_ROCK",
+              "type": 6,
+              "power": 125
+            }
+          },
           "types": {
             "6": {
               "typeId": 6,
@@ -91358,6 +93075,113 @@
           "name": "Type: Steel",
           "proto": "SILVALLY_STEEL",
           "form": 2705,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "605": {
+              "moveId": 605,
+              "moveName": "Multi Attack Steel",
+              "proto": "MULTI_ATTACK_STEEL",
+              "type": 9,
+              "power": 125
+            }
+          },
           "types": {
             "9": {
               "typeId": 9,
@@ -91369,6 +93193,113 @@
           "name": "Type: Water",
           "proto": "SILVALLY_WATER",
           "form": 2706,
+          "chargedMoves": {
+            "24": {
+              "moveId": 24,
+              "moveName": "Flamethrower",
+              "proto": "FLAMETHROWER",
+              "type": 10,
+              "power": 65
+            },
+            "39": {
+              "moveId": 39,
+              "moveName": "Ice Beam",
+              "proto": "ICE_BEAM",
+              "type": 15,
+              "power": 95
+            },
+            "45": {
+              "moveId": 45,
+              "moveName": "Aerial Ace",
+              "proto": "AERIAL_ACE",
+              "type": 3,
+              "power": 55
+            },
+            "50": {
+              "moveId": 50,
+              "moveName": "Poison Fang",
+              "proto": "POISON_FANG",
+              "type": 4,
+              "power": 30
+            },
+            "64": {
+              "moveId": 64,
+              "moveName": "Rock Slide",
+              "proto": "ROCK_SLIDE",
+              "type": 6,
+              "power": 75
+            },
+            "70": {
+              "moveId": 70,
+              "moveName": "Shadow Ball",
+              "proto": "SHADOW_BALL",
+              "type": 8,
+              "power": 100
+            },
+            "74": {
+              "moveId": 74,
+              "moveName": "Iron Head",
+              "proto": "IRON_HEAD",
+              "type": 9,
+              "power": 60
+            },
+            "79": {
+              "moveId": 79,
+              "moveName": "Thunderbolt",
+              "proto": "THUNDERBOLT",
+              "type": 13,
+              "power": 80
+            },
+            "83": {
+              "moveId": 83,
+              "moveName": "Dragon Claw",
+              "proto": "DRAGON_CLAW",
+              "type": 16,
+              "power": 45
+            },
+            "100": {
+              "moveId": 100,
+              "moveName": "X-Scissor",
+              "proto": "X_SCISSOR",
+              "type": 7,
+              "power": 45
+            },
+            "279": {
+              "moveId": 279,
+              "moveName": "Crunch",
+              "proto": "CRUNCH",
+              "type": 17,
+              "power": 65
+            },
+            "284": {
+              "moveId": 284,
+              "moveName": "Surf",
+              "proto": "SURF",
+              "type": 11,
+              "power": 60
+            },
+            "344": {
+              "moveId": 344,
+              "moveName": "Tri Attack",
+              "proto": "TRI_ATTACK",
+              "type": 1,
+              "power": 75
+            },
+            "353": {
+              "moveId": 353,
+              "moveName": "Psychic Fangs",
+              "proto": "PSYCHIC_FANGS",
+              "type": 14,
+              "power": 25
+            },
+            "607": {
+              "moveId": 607,
+              "moveName": "Multi Attack Water",
+              "proto": "MULTI_ATTACK_WATER",
+              "type": 11,
+              "power": 125
+            }
+          },
           "types": {
             "11": {
               "typeId": 11,
@@ -125448,7 +127379,8 @@
           "height": 2.1,
           "weight": 350.2,
           "firstEnergyCost": 200,
-          "subsequentEnergyCost": 40
+          "subsequentEnergyCost": 40,
+          "specialMove": 541
         }
       ],
       "purificationDust": 3000,
@@ -132762,6 +134694,23 @@
       "formName": "Type: Bug",
       "proto": "SILVALLY_BUG",
       "formId": 2690,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        603
+      ],
       "types": [
         7
       ],
@@ -133092,6 +135041,23 @@
       "formName": "Type: Dark",
       "proto": "SILVALLY_DARK",
       "formId": 2691,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        613
+      ],
       "types": [
         17
       ],
@@ -133422,6 +135388,23 @@
       "formName": "Type: Dragon",
       "proto": "SILVALLY_DRAGON",
       "formId": 2692,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        612
+      ],
       "types": [
         16
       ],
@@ -133752,6 +135735,23 @@
       "formName": "Type: Electric",
       "proto": "SILVALLY_ELECTRIC",
       "formId": 2693,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        609
+      ],
       "types": [
         13
       ],
@@ -134082,6 +136082,23 @@
       "formName": "Type: Fairy",
       "proto": "SILVALLY_FAIRY",
       "formId": 2694,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        614
+      ],
       "types": [
         18
       ],
@@ -134412,6 +136429,23 @@
       "formName": "Type: Fighting",
       "proto": "SILVALLY_FIGHTING",
       "formId": 2695,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        598
+      ],
       "types": [
         2
       ],
@@ -134742,6 +136776,23 @@
       "formName": "Type: Fire",
       "proto": "SILVALLY_FIRE",
       "formId": 2696,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        606
+      ],
       "types": [
         10
       ],
@@ -135072,6 +137123,23 @@
       "formName": "Type: Flying",
       "proto": "SILVALLY_FLYING",
       "formId": 2697,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        599
+      ],
       "types": [
         3
       ],
@@ -135402,6 +137470,23 @@
       "formName": "Type: Ghost",
       "proto": "SILVALLY_GHOST",
       "formId": 2698,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        604
+      ],
       "types": [
         8
       ],
@@ -135732,6 +137817,23 @@
       "formName": "Type: Grass",
       "proto": "SILVALLY_GRASS",
       "formId": 2699,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        608
+      ],
       "types": [
         12
       ],
@@ -136062,6 +138164,23 @@
       "formName": "Type: Ground",
       "proto": "SILVALLY_GROUND",
       "formId": 2700,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        601
+      ],
       "types": [
         5
       ],
@@ -136392,6 +138511,23 @@
       "formName": "Type: Ice",
       "proto": "SILVALLY_ICE",
       "formId": 2701,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        611
+      ],
       "types": [
         15
       ],
@@ -136722,6 +138858,23 @@
       "formName": "Type: Poison",
       "proto": "SILVALLY_POISON",
       "formId": 2702,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        600
+      ],
       "types": [
         4
       ],
@@ -137052,6 +139205,23 @@
       "formName": "Type: Psychic",
       "proto": "SILVALLY_PSYCHIC",
       "formId": 2703,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        610
+      ],
       "types": [
         14
       ],
@@ -137382,6 +139552,23 @@
       "formName": "Type: Rock",
       "proto": "SILVALLY_ROCK",
       "formId": 2704,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        602
+      ],
       "types": [
         6
       ],
@@ -137712,6 +139899,23 @@
       "formName": "Type: Steel",
       "proto": "SILVALLY_STEEL",
       "formId": 2705,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        605
+      ],
       "types": [
         9
       ],
@@ -138042,6 +140246,23 @@
       "formName": "Type: Water",
       "proto": "SILVALLY_WATER",
       "formId": 2706,
+      "chargedMoves": [
+        24,
+        284,
+        39,
+        79,
+        353,
+        50,
+        64,
+        83,
+        74,
+        100,
+        70,
+        344,
+        279,
+        45,
+        607
+      ],
       "types": [
         11
       ],
@@ -150530,7 +152751,8 @@
     "541": {
       "id": 541,
       "name": "Ice Beam+",
-      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE"
+      "proto": "VM_MOVE_TEMP_EVOLUTION_MEGA_V0362_POKEMON_GLALIE",
+      "power": 170
     },
     "542": {
       "id": 542,
